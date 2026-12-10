@@ -1,9 +1,9 @@
 class VleerNightly < Formula
   desc "Music, but without the subscription (nightly build)"
   homepage "https://vleer.app"
-  url "https://cdn.vleer.app/nightly/Vleer-0.3.0-nightly.20261209.473-#{Hardware::CPU.arm? ? "aarch64" : "x86_64"}.tar.gz"
-  version "0.3.0-nightly.20261209.473"
-  sha256 Hardware::CPU.arm? ? "0e8eebcb45178b0d40bf0d9e9f01ba84ee763166976265f702cb921f789f3eb5" : "508e1860aa7ff60b9cd86d3563836116569f749672609046daca60634da82512"
+  url "https://cdn.vleer.app/nightly/Vleer-0.3.0-nightly.20261210.474-#{Hardware::CPU.arm? ? "aarch64" : "x86_64"}.tar.gz"
+  version "0.3.0-nightly.20261210.474"
+  sha256 Hardware::CPU.arm? ? "5d7c116d912534458d47eecaa8db9ddf4878e6a04ab03aacd17e129a9ac7099f" : "02ff9cbb7394716a2312a47dd6f433fb436e29480176a287d937929bcdbe566f"
 
   conflicts_with "vleer"
 
