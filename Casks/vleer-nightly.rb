@@ -1,11 +1,11 @@
 cask "vleer-nightly" do
   arch arm: "aarch64", intel: "x86_64"
 
-  version "0.3.0-nightly.20261213.487"
-  sha256 arm:    "b5f89c49f00e043f1d2d5034a299cfa6db97ffcfd0f543e0001329f0d48824c9",
-         x86_64: "8d2c94000c0171656d748b9a32bab13bdcdbe7c6eb994bd7bf093b5c4eaceeb3"
+  version "0.3.0-nightly.20261214.490"
+  sha256 arm:    "2699d6df1e932850c619b3088250e1186a222c0e88dbfa271b371034756d57d7",
+         x86_64: "d5b58868aa2fcc5bbcc9e2ffb2af7f5cb419bc25eb364fd3f685ccad0d651020"
 
-  url "https://cdn.vleer.app/nightly/Vleer-0.3.0-nightly.20261213.487-#{arch}.dmg"
+  url "https://cdn.vleer.app/nightly/Vleer-0.3.0-nightly.20261214.490-#{arch}.dmg"
   name "Vleer"
   desc "Music, but without the subscription (nightly build)"
   homepage "https://vleer.app/"
